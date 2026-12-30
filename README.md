@@ -46,7 +46,7 @@ store-manager/
 │   ├── main_menu.py
 │   ├── manager_menu.py
 │   ├── customer_menu.py
-│   └── utilit.py
+│   └── utils.py
 │
 ├── models/
 │   ├── __init__.py
